@@ -12,4 +12,4 @@ jobs:
   renovate-config:
     permissions:
       contents: read
-    uses: unabandoned/.github/.github/workflows/reusable-renovate-config.yml@a1dfa9c42328956665529926dcbac9dcf1be5ea6 # v1.3.11
+    uses: unabandoned/.github/.github/workflows/reusable-renovate-config.yml@5c9d860c0d6132ac38e43b6a8d2a1b8124463254 # v1.3.12
