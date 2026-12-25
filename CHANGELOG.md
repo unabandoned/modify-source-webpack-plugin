@@ -4,6 +4,13 @@
 
 Fixed bug when plugin doesn't attach loader to module and file is not being modified again in watch mode after triggered re-compilation.
 
+## [5.0.1](https://github.com/unabandoned/modify-source-webpack-plugin/compare/modify-source-webpack-plugin-v5.0.0...modify-source-webpack-plugin-v5.0.1) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* stop generating and shipping source maps ([#37](https://github.com/unabandoned/modify-source-webpack-plugin/issues/37)) ([e5d6396](https://github.com/unabandoned/modify-source-webpack-plugin/commit/e5d6396661229608cd34598afd36ef9d44ebf426))
+
 ## [5.0.0](https://github.com/unabandoned/modify-source-webpack-plugin/compare/modify-source-webpack-plugin-v4.1.0...modify-source-webpack-plugin-v5.0.0) (2026-10-08)
 
 
