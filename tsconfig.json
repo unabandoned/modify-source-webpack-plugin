@@ -9,7 +9,6 @@
     "types": ["node"],
     "skipLibCheck": true,
     "strict": true,
-    "declaration": true,
-    "sourceMap": true
+    "declaration": true
   }
 }
